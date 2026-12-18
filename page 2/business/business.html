@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="business.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="http://googleapis.com">
+</head>
+
+<body>
+    <header class="py-3 px-2 px-md-4">
+        <nav class="navbar navbar-expand-md fairmoney-navbar mx-auto">
+            <div class="container-fluid px-3 px-lg-4 d-flex align-items-center">
+
+                <div class="d-flex align-items-center gap-2">
+                    <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#fairmoneyNav" aria-controls="fairmoneyNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <a class="navbar-brand d-flex align-items-center" href="../..//landing_page/index.html">
+                        <img src="fairmoney-logo-DR-jkARz (1).png" alt="FairMoney" class="brand-logo-img" />
+                        <img src="fairmony logo-inspect.png" alt="FairMoney" class="brand-icon-only" />
+                    </a>
+                </div>
+
+                <a href="#" class="btn btn-download rounded-pill px-4 py-2 order-md-3 ms-auto ms-md-0">
+                    Download the app
+                </a>
+
+                <!-- Nav Links & Right Actions -->
+                <div class="collapse navbar-collapse gap-3 order-md-2" id="fairmoneyNav">
+
+                    <!-- Left Navigation Items -->
+                    <ul class="navbar-nav me-auto  ms-md-3 align-items-md-center gap-2">
+
+                        <!-- PERSONAL DROPDOWN -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-personal dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside"
+                                aria-expanded="false">
+                                <img src="personal-icon.svg" alt="" class="nav-link-icon" />
+                                <span class="p-text">Personal</span>
+                                <img src="chevron-down-solid-full green.svg" alt="" class="p-icon" />
+                            </a>
+
+                            <div class="dropdown-menu personal-menu border-0 shadow-lg p-0 mt-2">
+                                <ul class="list-unstyled mb-0 p-3 personal-list">
+
+                                    <!-- Banking -->
+                                    <li>
+                                        <a href="../..//page 4/banking/banking.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy"><img src="banking icon.svg" alt=""
+                                                    class="fa-svg-white" /></span>
+                                            <span class="item-label">Banking</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Lending (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-green">
+                                                    <img src="lending icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Lending</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Lending">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-green border-0" shadow-lg>
+                                                <h3 class="fw-bold mb-3">Lending</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Lending Overview</a></li>
+                                                    <li><a href="#">FlexiCredit</a></li>
+                                                    <li><a href="#">Consumer Loans</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <!-- Savings (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-blue">
+                                                    <img src="savings icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Savings</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Savings">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-blue border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Savings</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Savings Overview</a></li>
+                                                    <li><a href="#">FairLock</a></li>
+                                                    <li><a href="#">FairSave</a></li>
+                                                    <li><a href="#">FairTarget</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Help and Support (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-teal">
+                                                    <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Help and Support</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Help and Support">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-dark border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Help and Support</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Contact Us</a></li>
+                                                    <li><a href="#">FAQs</a></li>
+                                                    <li><a href="#">Privacy Policy</a></li>
+                                                    <li><a href="#">Terms and Conditions</a></li>
+                                                    <li><a href="#">FlexiCredit Terms and Conditions</a></li>
+                                                    <li><a href="#">Whistleblower Policy</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+
+                        <!-- BUSINESS DROPDOWN (2-COLUMN MEGA MENU) -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-business dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="briefcase-business.svg" alt="" class="nav-link-icon" />
+                                <span class="b-text">Business</span>
+                                <img src="chevron-down-solid-full.svg" alt="" class="b-icon" />
+                            </a>
+
+                            <div class="dropdown-menu business-menu border-0 shadow-lg p-3 p-md-4 mt-2">
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <a href="../business/business.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="fairmoney biz icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">FairMoney Business</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="banking icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Banking</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="payment and pos icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Payments & POS</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz loan icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Loans</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="../../page 5/savings.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz savings icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Savings</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Help and Support</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="termncond icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Terms and Conditions</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                    <!-- Right Actions: Currency Selector & Download CTA -->
+                    <!-- <div
+                        class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-3 mt-3 mt-lg-0">
+                    </div> -->
+                    <!-- Currency Dropdown -->
+                    <div class="dropdown currency-dropdown me-md-2">
+                        <button class="btn currency-btn dropdown-toggle d-flex align-items-center gap-2" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                            <span class="fw-semibold">NGN</span>
+                            <img src="chevron-down-solid-full.svg" alt="" class="c-icon" />
+                        </button>
+
+                        <ul class="dropdown-menu dropdown-menu-end currency-menu border-0 shadow-lg p-2 mt-2">
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                                    <span class="fw-halfbold">NGN</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="UGA logo.svg" alt="UGA" class="flag-icon" />
+                                    <span class="fw-halfbold">UGA</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="ZMB logo.svg" alt="ZMB" class="flag-icon" />
+                                    <span class="fw-halfbold">ZMB</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+        <div class="mobile-header-wrapper">
+            <nav class="navbar fairmoney-mobile-bar">
+                <div class="container-fluid px-3 d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn p-1 border-0 shadow-none mobile-open-btn" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#mobileGreenDrawer"
+                            aria-controls="mobileGreenDrawer" aria-expanded="false" aria-label="Open menu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <a href="../../landing_page/index.html" class="d-flex align-items-center">
+                            <img src="fairmony logo-inspect.png" alt="FairMoney" class="mobile-brand-icon" />
+                        </a>
+                    </div>
+
+                    <a href="#" class="btn btn-download mobile-download-btn rounded-pill">
+                        Download
+                    </a>
+                </div>
+            </nav>
+
+            <div class="collapse mobile-green-drawer" id="mobileGreenDrawer">
+                <div class="drawer-inner d-flex flex-column h-100">
+
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <a href="../../landing_page/index.html" class="drawer-brand-text text-decoration-none">FairMoney</a>
+                        <button type="button" class="btn-close btn-close-white shadow-none" data-bs-toggle="collapse"
+                            data-bs-target="#mobileGreenDrawer" aria-label="Close menu"></button>
+                    </div>
+
+                    <ul class="nav nav-pills drawer-tabs gap-2 mb-4" id="mobileDrawerTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="mob-personal-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-personal-pane" type="button" role="tab" aria-selected="true">
+                                Personal
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="mob-business-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-business-pane" type="button" role="tab" aria-selected="false">
+                                Business
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content flex-grow-1 overflow-auto" id="mobileDrawerTabContent">
+
+                        <div class="tab-pane fade show active" id="mob-personal-pane" role="tabpanel">
+                            <a href="../../landing_page/index.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <div class="drawer-accordion" id="personalDrawerAccordion">
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accBorrow"
+                                        aria-expanded="false">
+                                        <span>Borrow & Grow</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accBorrow" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Personal Loans</a></li>
+                                            <li><a href="#">FlexiCredit</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accSave"
+                                        aria-expanded="false">
+                                        <span>Save & Invest</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accSave" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Savings Overview</a></li>
+                                            <li><a href="#">FairLock</a></li>
+                                            <li><a href="#">FairSave</a></li>
+                                            <li><a href="#">FairTarget</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <a href="../../page 4/banking/banking.html"
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100 text-decoration-none">
+                                        <span class="bnkhover">Banking</span>
+                                    </a>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accHelp"
+                                        aria-expanded="false">
+                                        <span>Help</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accHelp" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Blog</a></li>
+                                            <li><a href="#">FAQs</a></li>
+                                            <li><a href="#">Contact Us</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="mob-business-pane" role="tabpanel">
+                            <a href="../business/business.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney Business</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <ul class="list-unstyled drawer-business-list mb-0">
+                                <li><a href="#">Business Banking</a></li>
+                                <li><a href="#">Payments & POS</a></li>
+                                <li><a href="#">Business Loans</a></li>
+                                <li><a href="../../page 5/savings.html">Business Savings</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Help and Support</a></li>
+                                <li><a href="#">Terms and Conditions</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <section class="biz-hero">
+        <div class="biz-hero-cont">
+            <div class="biz-her-cont-text">
+                <h1>Business Banking, Sorted</h1>
+                <p class="biz-hero-sub">
+                    From your first transaction to your next big milestone, FairMoney Business gives you the tools,
+                    funding, and support to grow with confidence.
+                </p>
+
+                <div class="biz-hero-actions">
+                    <a href="#" class="biz-btn-primary">Download the app</a>
+                    <a href="#" class="biz-btn-outline">Speak to Sales</a>
+                </div>
+            </div>
+
+            <div class="biz-hero-media">
+                <img src="desktop-CMg4sr3h-business page.png" alt="FairMoney Business web and mobile dashboard"
+                    class="biz-hero-img">
+            </div>
+        </div>
+    </section>
+    <!-- Business Partner Logo Marquee -->
+    <section class="biz-marquee-section">
+        <div class="biz-marquee">
+            <div class="biz-marquee-track">
+                <!-- Group 1 (Starts with Eat N'Go on page load) -->
+                <div class="biz-marquee-group">
+                    <div class="partner-card"><img src="eat-n-go-CElacWp1.png" alt="Eat N'Go"></div>
+                    <div class="partner-card"><img src="four-points-D5jRkFRq-carosel.png" alt="Four Points by Sheraton">
+                    </div>
+                    <div class="partner-card"><img src="marybrand-carosel.png" alt="Maybrands"></div>
+                    <div class="partner-card"><img src="ups-carosel.png" alt="UPS"></div>
+                    <div class="partner-card"><img src="e-B9gRhmY8-carosel.png" alt="Ebeano"></div>
+                    <div class="partner-card"><img src="carosel-cds.png" alt="Domino's Pizza"></div>
+                    <div class="partner-card"><img src="cold-stone-D3S6xnec.png" alt="Cold Stone Creamery"></div>
+                    <div class="partner-card"><img src="wheatbaker.png" alt="The Wheatbaker"></div>
+                </div>
+
+                <!-- Group 2 (Exact Duplicate for Seamless Endless Loop) -->
+                <div class="biz-marquee-group" aria-hidden="true">
+                    <div class="partner-card"><img src="eat-n-go-CElacWp1.png" alt="Eat N'Go"></div>
+                    <div class="partner-card"><img src="four-points-D5jRkFRq-carosel.png" alt="Four Points by Sheraton">
+                    </div>
+                    <div class="partner-card"><img src="marybrand-carosel.png" alt="Maybrands"></div>
+                    <div class="partner-card"><img src="ups-carosel.png" alt="UPS"></div>
+                    <div class="partner-card"><img src="e-B9gRhmY8-carosel.png" alt="Ebeano"></div>
+                    <div class="partner-card"><img src="carosel-cds.png" alt="Domino's Pizza"></div>
+                    <div class="partner-card"><img src="cold-stone-D3S6xnec.png" alt="Cold Stone Creamery"></div>
+                    <div class="partner-card"><img src="wheatbaker.png" alt="The Wheatbaker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Business Trust & Security Badges Section -->
+    <section class="biz-trust-section">
+        <div class="biz-trust-cont">
+            <!-- Top Row: 3 Columns -->
+            <div class="biz-trust-top">
+                <div class="biz-trust-card">
+                    <div class="biz-trust-icon">
+                        <img src="cbn-logo-updated.png" alt="Central Bank of Nigeria" class="biz-cbn-lg">
+                    </div>
+                    <h3>Licensed by CBN</h3>
+                    <p>FairMoney Business Bank is fully licensed and regulated by the Central Bank of Nigeria.</p>
+                </div>
+
+                <div class="biz-trust-card">
+                    <div class="biz-trust-icon">
+                        <img src="ndic-logo-updated.png" alt="NDIC" class="biz-ndic-lg">
+                    </div>
+                    <h3>NDIC Insured</h3>
+                    <p>Your deposits are protected by the Nigeria Deposit Insurance Corporation.</p>
+                </div>
+
+                <div class="biz-trust-card">
+                    <div class="biz-trust-icon biz-ft-badge">
+                        <span>FT</span>
+                    </div>
+                    <h3>Financial Times</h3>
+                    <p>One of Africa's 20 Fastest Growing Companies (2024).</p>
+                </div>
+            </div>
+
+            <!-- Bottom Row: 2 Centered Columns -->
+            <div class="biz-trust-bottom">
+                <div class="biz-trust-card biz-bottom-one">
+                    <div class="biz-trust-icon biz-gray-circle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D2739" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Secure & Encrypted</h3>
+                    <p>Bank-grade encryption protects every transaction.</p>
+                </div>
+
+                <div class="biz-trust-card biz-bottom-two">
+                    <div class="biz-trust-icon biz-gray-circle">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D2739" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Dedicated Support</h3>
+                    <p>A team that understands business banking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Business Growth Features Section -->
+    <section class="biz-growth-section">
+        <div class="biz-growth-cont">
+            <h2 class="biz-growth-heading">Everything Your Business<br>Needs To Grow</h2>
+
+            <div class="biz-feature-list">
+                <!-- Card 1: A Free Business Account (Mint Card, Image Left, Text Right) -->
+                <div class="biz-feature-card card-mint card-flush-left">
+                    <div class="biz-feature-media">
+                        <img src="feature-1-CCPyxB4E-bizpage.png" alt="A Free Business Account">
+                    </div>
+                    <div class="biz-feature-text">
+                        <h3>A Free Business Account</h3>
+                        <p>Open an account in minutes. Send and receive payments, pay bills, and manage your finances.
+                        </p>
+                        <a href="#" class="biz-feature-btn">Open an Account</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Accept Payments Anywhere (White Card, Text Left, Image Right) -->
+                <div class="biz-feature-card card-white card-reverse">
+                    <div class="biz-feature-text">
+                        <h3>Accept Payments Anywhere</h3>
+                        <p>Reliable POS terminals with fast settlements and real-time transaction tracking.</p>
+                        <a href="#" class="biz-feature-btn">Get a POS Terminal</a>
+                    </div>
+                    <div class="biz-feature-media">
+                        <img src="feature-2-CaNtWM-Z-bizpage.png" alt="Accept Payments Anywhere">
+                    </div>
+                </div>
+
+                <!-- Card 3: Business Loans To Accelerate Growth (White Card, Image Left, Text Right) -->
+                <div class="biz-feature-card card-white">
+                    <div class="biz-feature-media">
+                        <img src="feature-3-CK-h9724.png" alt="Business Loans To Accelerate Growth">
+                    </div>
+                    <div class="biz-feature-text">
+                        <h3>Business Loans To Accelerate Growth</h3>
+                        <p>Access secured loans designed around your business needs.</p>
+                        <a href="#" class="biz-feature-btn">Apply for a Loan</a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Earn More On Business Savings (Mint Card, Text Left, Image Right) -->
+                <div class="biz-feature-card card-mint card-reverse">
+                    <div class="biz-feature-text">
+                        <h3>Earn More On Business Savings</h3>
+                        <p>Grow your reserves with high-interest savings plans.</p>
+                        <a href="#" class="biz-feature-btn">Start Saving</a>
+                    </div>
+                    <div class="biz-feature-media">
+                        <img src="feature-4-BMERnfGE.png" alt="Earn More On Business Savings">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- One Dashboard. Total Control. Section -->
+    <section class="biz-dashboard-section">
+        <div class="biz-dashboard-cont">
+            <h2>One Dashboard. Total Control.</h2>
+            <p class="biz-dashboard-sub">
+                Track transactions, monitor sales, and manage multiple outlets from one place.
+            </p>
+
+            <div class="biz-dashboard-media">
+                <img src="dashboard-control-6UgQxCKN.png" alt="FairMoney Business Web Dashboard"
+                    class="biz-dashboard-img">
+            </div>
+        </div>
+    </section>
+    <!-- Steady Growth Satisfied Customers Section -->
+    <section class="biz-stats-section">
+        <div class="biz-stats-cont">
+            <h2>Steady Growth<br>Satisfied Customers</h2>
+            <p class="biz-stats-sub">Join thousands of Nigerian businesses banking with us</p>
+
+            <div class="biz-stats-grid">
+                <!-- Stat 1 -->
+                <div class="biz-stat-item">
+                    <div class="biz-stat-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-smile h-5 w-5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                            <line x1="9" x2="9.01" y1="9" y2="9"></line>
+                            <line x1="15" x2="15.01" y1="9" y2="9"></line>
+                        </svg>
+                    </div>
+                    <div class="biz-stat-number">600K+</div>
+                    <div class="biz-stat-label">Active Users</div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="biz-stat-item">
+                    <div class="biz-stat-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-banknote h-5 w-5">
+                            <rect width="20" height="12" x="2" y="6" rx="2"></rect>
+                            <circle cx="12" cy="12" r="2"></circle>
+                            <path d="M6 12h.01M18 12h.01"></path>
+                        </svg>
+                    </div>
+                    <div class="biz-stat-number">₦500bn</div>
+                    <div class="biz-stat-label">Monthly transactions</div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="biz-stat-item">
+                    <div class="biz-stat-badge">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-server h-5 w-5">
+                            <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                            <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                            <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                            <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                        </svg>
+                    </div>
+                    <div class="biz-stat-number">600k+</div>
+                    <div class="biz-stat-label">Deployed POS</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Faint Background Watermark -->
+        <div class="biz-stats-watermark" aria-hidden="true"
+            class="pointer-events-none select-none absolute inset-x-0 bottom-0 text-center font-inter font-bold text-[#E8F5E9] text-[100px] md:text-[180px] leading-none -mb-6">
+            FairMoney</div>
+    </section>
+    <!-- Meet Some of Our FairBusiness Owners Section -->
+    <section class="biz-owners-section">
+        <div id="bizOwnersCarousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="biz-owner-slide">
+                        <div class="biz-owner-left">
+                            <div class="biz-owner-content">
+                                <span class="biz-owner-pill">Meet some of our FairBusiness Owners</span>
+                                <h3>One of the best services!</h3>
+                                <p class="biz-owner-quote">
+                                    FairMoney Business is by far one of the best services I have used in the longest
+                                    time
+                                    and it's been very great. It's very easy and seamless to use. I don't go through the
+                                    issue of a bad network because it's very swipe. I recommend FairMoney Business to
+                                    all
+                                    business owners out there.
+                                </p>
+                                <div class="biz-owner-divider"></div>
+                                <div class="biz-owner-author">
+                                    <strong>Chef Randy</strong>
+                                    <span>Baker</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="biz-owner-right" style="background-image: url(chef\ randy-1.png);">
+                            <button type="button" class="biz-play-btn" aria-label="Play Chef Randy testimonial">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#163300">
+                                    <polygon points="6,4 20,12 6,20"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="biz-owner-slide">
+                        <div class="biz-owner-left">
+                            <div class="biz-owner-content">
+                                <span class="biz-owner-pill">Meet some of our FairBusiness Owners</span>
+                                <h3>Game-changer for our business</h3>
+                                <p class="biz-owner-quote">
+                                    Since we started using FairMoney Business, our customers always compliment how
+                                    fast the transactions are. They no longer have to wait around for verification.
+                                </p>
+                                <div class="biz-owner-divider"></div>
+                                <div class="biz-owner-author">
+                                    <strong>Adeniyo</strong>
+                                    <span>Branding & Innovation, Nuts About Cakes</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="biz-owner-right" style="background-image: url(adeniyo.png);">
+                            <button type="button" class="biz-play-btn" aria-label="Play Adeniyo testimonial">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#163300">
+                                    <polygon points="6,4 20,12 6,20"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="biz-owner-slide">
+                        <div class="biz-owner-left">
+                            <div class="biz-owner-content">
+                                <span class="biz-owner-pill">Meet some of our FairBusiness Owners</span>
+                                <h3>Reliable and seamless</h3>
+                                <p class="biz-owner-quote">
+                                    FairMoney Business has helped our customer service. We haven't had any complaints
+                                    regarding payment. Our customers find the FMB POS user friendly.
+                                </p>
+                                <div class="biz-owner-divider"></div>
+                                <div class="biz-owner-author">
+                                    <strong>Joan Pobruzeka</strong>
+                                    <span>CEO, Pobruz's</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="biz-owner-right" style="background-image: url(joan.png);">
+                            <button type="button" class="biz-play-btn" aria-label="Play Joan Pobruzeka testimonial">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#163300">
+                                    <polygon points="6,4 20,12 6,20"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-item">
+                    <div class="biz-owner-slide">
+                        <div class="biz-owner-left">
+                            <div class="biz-owner-content">
+                                <span class="biz-owner-pill">Meet some of our FairBusiness Owners</span>
+                                <h3>Built for business owners</h3>
+                                <p class="biz-owner-quote">
+                                    I've recommended FairMoney Business to several friends running shops. The
+                                    dashboard alone makes it worth it for tracking what's coming in.
+                                </p>
+                                <div class="biz-owner-divider"></div>
+                                <div class="biz-owner-author">
+                                    <strong>Tunde A.</strong>
+                                    <span>Retail Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="biz-owner-right" style="background-image: url(tunde-4.png);">
+                            <button type="button" class="biz-play-btn" aria-label="Play Tunde A. testimonial">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="#163300">
+                                    <polygon points="6,4 20,12 6,20"></polygon>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Numbered Slide Switcher Buttons (1, 2, 3, 4) -->
+            <div class="carousel-indicators biz-owner-dots">
+                <button type="button" data-bs-target="#bizOwnersCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1">1</button>
+                <button type="button" data-bs-target="#bizOwnersCarousel" data-bs-slide-to="1"
+                    aria-label="Slide 2">2</button>
+                <button type="button" data-bs-target="#bizOwnersCarousel" data-bs-slide-to="2"
+                    aria-label="Slide 3">3</button>
+                <button type="button" data-bs-target="#bizOwnersCarousel" data-bs-slide-to="3"
+                    aria-label="Slide 4">4</button>
+            </div>
+        </div>
+    </section>
+    <!-- Ready To Take Your Business To The Next Level? Section -->
+    <section class="biz-next-level">
+        <div class="biz-next-cont">
+            <div class="biz-next-cont-top">
+                <h2>Ready To Take Your Business<br>To The Next Level?</h2>
+                <p class="biz-next-sub">
+                    Get a live taste of what it feels like to use our product to solve various problems
+                </p>
+            </div>
+
+            <div class="biz-next-grid">
+                <!-- Left Column: Dark Green Rounded Phone Mockup Container -->
+                <div class="biz-next-media">
+                    <img src="left-side-Bm5tiBzy.png" alt="FairMoney Business Mobile App" class="biz-next-phone">
+                </div>
+
+                <!-- Right Column: 3 Step Cards + App Store Badges -->
+                <div class="biz-next-steps">
+                    <!-- Step 1 -->
+                    <div class="biz-step-card">
+                        <div class="biz-step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-download h-5 w-5 st-current"
+                                data-label="svg.lucide">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" class=""></path>
+                                <polyline points="7 10 12 15 17 10" class=""></polyline>
+                                <line x1="12" x2="12" y1="15" y2="3" class=""></line>
+                            </svg>
+                        </div>
+                        <div class="biz-step-info">
+                            <h3>Download the FairMoney Business App</h3>
+                            <p>Get started by downloading the FairMoney Business app from the App Store or Google Play.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="biz-step-card">
+                        <div class="biz-step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-shield-check h-5 w-5 st-current"
+                                data-label="svg.lucide">
+                                <path
+                                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                                    class=""></path>
+                                <path d="m9 12 2 2 4-4" class=""></path>
+                            </svg>
+                        </div>
+                        <div class="biz-step-info">
+                            <h3>Verify Your Details</h3>
+                            <p>Provide your business information and complete your verification quickly in the app.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="biz-step-card">
+                        <div class="biz-step-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-banknote h-5 w-5 st-current"
+                                data-label="svg.lucide">
+                                <rect width="20" height="12" x="2" y="6" rx="2" class=""></rect>
+                                <circle cx="12" cy="12" r="2"></circle>
+                                <path d="M6 12h.01M18 12h.01"></path>
+                            </svg>
+                        </div>
+                        <div class="biz-step-info">
+                            <h3>Start Banking</h3>
+                            <p>Send money, collect payments, and apply for funding all from day one.</p>
+                        </div>
+                    </div>
+
+                    <!-- App Download Badges -->
+                    <div class="biz-next-download">
+                        <span>FMB Mobile App available on</span>
+                        <div class="biz-store-badges">
+                            <a href="#" aria-label="Get it on Google Play">
+                                <img src="google-play-badge-final-DqPtJL0B.png" alt="Get it on Google Play"
+                                    class="google-badge">
+                            </a>
+                            <a href="#" aria-label="Download on the App Store">
+                                <img src="app-store-badge-final-Cs_6u2tB.png" alt="Download on the App Store"
+                                    class="apple-badge">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Ready To Grow Your Business Enquiry Section (#enquiry) -->
+    <section class="biz-enquiry-section" id="enquiry">
+        <div class="biz-enquiry-cont">
+            <div class="biz-enquiry-grid">
+                <!-- Left Column -->
+                <div class="biz-enquiry-text">
+                    <h2>Ready to grow your business?</h2>
+                    <p>
+                        Tell us about your business and a member of the FairMoney Business team will call you
+                        back to find the right products for you.
+                    </p>
+                </div>
+
+                <!-- Right Column: White Form Card -->
+                <div class="biz-enquiry-card">
+                    <form class="biz-enquiry-form" id="bizEnquiryForm" action="#" method="post">
+                        <!-- Full name -->
+                        <div class="biz-form-group">
+                            <label for="bizFullName">Full name</label>
+                            <input type="text" id="bizFullName" name="full_name" required>
+                        </div>
+
+                        <!-- Phone number & Email address -->
+                        <div class="biz-form-row">
+                            <div class="biz-form-group">
+                                <label for="bizPhone">Phone number</label>
+                                <input type="tel" id="bizPhone" name="phone" placeholder="08031234567" required>
+                            </div>
+                            <div class="biz-form-group">
+                                <label for="bizEmail">Email address</label>
+                                <input type="email" id="bizEmail" name="email" required>
+                            </div>
+                        </div>
+
+                        <!-- Business name -->
+                        <div class="biz-form-group">
+                            <label for="bizName">Business name</label>
+                            <input type="text" id="bizName" name="business_name" required>
+                        </div>
+
+                        <!-- Average monthly turnover & Business type -->
+                        <div class="biz-form-row">
+                            <div class="biz-form-group">
+                                <label>Average monthly turnover</label>
+                                <div class="dropdown biz-dropdown">
+                                    <input type="radio" name="turnover" id="turn-0" value="" checked hidden>
+                                    <input type="radio" name="turnover" id="turn-1" value="Below ₦1m" hidden>
+                                    <input type="radio" name="turnover" id="turn-2" value="₦1m - ₦5m" hidden>
+                                    <input type="radio" name="turnover" id="turn-3" value="₦5m - ₦20m" hidden>
+                                    <input type="radio" name="turnover" id="turn-4" value="₦20m - ₦50m" hidden>
+                                    <input type="radio" name="turnover" id="turn-5" value="₦50m - ₦200m" hidden>
+                                    <input type="radio" name="turnover" id="turn-6" value="Above ₦200m" hidden>
+                                    <button class="biz-select-trigger" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        <span class="biz-val turn-0">Select turnover</span>
+                                        <span class="biz-val turn-1">Below ₦1m</span>
+                                        <span class="biz-val turn-2">₦1m - ₦5m</span>
+                                        <span class="biz-val turn-3">₦5m - ₦20m</span>
+                                        <span class="biz-val turn-4">₦20m - ₦50m</span>
+                                        <span class="biz-val turn-5">₦50m - ₦200m</span>
+                                        <span class="biz-val turn-6">Above ₦200m</span>
+                                        <svg class="biz-select-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                            fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polyline points="6 9 12 15 18 9"></polyline>
+                                        </svg>
+                                    </button>
+                                    <ul class="dropdown-menu biz-dropdown-menu">
+                                        <li><label for="turn-1" class="dropdown-item">Below ₦1m</label></li>
+                                        <li><label for="turn-2" class="dropdown-item">₦1m - ₦5m</label></li>
+                                        <li><label for="turn-3" class="dropdown-item">₦5m - ₦20m</label></li>
+                                        <li><label for="turn-4" class="dropdown-item">₦20m - ₦50m</label></li>
+                                        <li><label for="turn-5" class="dropdown-item">₦50m - ₦200m</label></li>
+                                        <li><label for="turn-6" class="dropdown-item">Above ₦200m</label></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="biz-form-group">
+                                <label>Business type</label>
+                                <div class="dropdown biz-dropdown">
+                                    <input type="radio" name="business_type" id="btype-0" value="" checked hidden>
+                                    <input type="radio" name="business_type" id="btype-1" value="Retail shop" hidden>
+                                    <input type="radio" name="business_type" id="btype-2"
+                                        value="Wholesale or distribution" hidden>
+                                    <input type="radio" name="business_type" id="btype-3" value="Trading (open market)"
+                                        hidden>
+                                    <input type="radio" name="business_type" id="btype-4" value="Manufacturing" hidden>
+                                    <input type="radio" name="business_type" id="btype-5" value="Services only" hidden>
+                                    <button class="biz-select-trigger" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        <span class="biz-val btype-0">Select business type</span>
+                                        <span class="biz-val btype-1">Retail shop</span>
+                                        <span class="biz-val btype-2">Wholesale or distribution</span>
+                                        <span class="biz-val btype-3">Trading (open market)</span>
+                                        <span class="biz-val btype-4">Manufacturing</span>
+                                        <span class="biz-val btype-5">Services only</span>
+                                        <svg class="biz-select-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                            fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polyline points="6 9 12 15 18 9"></polyline>
+                                        </svg>
+                                    </button>
+                                    <ul class="dropdown-menu biz-dropdown-menu">
+                                        <li><label for="btype-1" class="dropdown-item">Retail shop</label></li>
+                                        <li><label for="btype-2" class="dropdown-item">Wholesale or distribution</label>
+                                        </li>
+                                        <li><label for="btype-3" class="dropdown-item">Trading (open market)</label>
+                                        </li>
+                                        <li><label for="btype-4" class="dropdown-item">Manufacturing</label></li>
+                                        <li><label for="btype-5" class="dropdown-item">Services only</label></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Premises & Years trading -->
+                        <div class="biz-form-row">
+                            <div class="biz-form-group">
+                                <label>Premises</label>
+                                <div class="dropdown biz-dropdown">
+                                    <input type="radio" name="premises" id="prem-0" value="" checked hidden>
+                                    <input type="radio" name="premises" id="prem-1" value="Dedicated shop or warehouse"
+                                        hidden>
+                                    <input type="radio" name="premises" id="prem-2" value="Shared or market stall"
+                                        hidden>
+                                    <input type="radio" name="premises" id="prem-3" value="No fixed premises" hidden>
+                                    <input type="radio" name="premises" id="prem-4" value="Online only" hidden>
+
+                                    <button class="biz-select-trigger" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        <span class="biz-val prem-0">Select premises</span>
+                                        <span class="biz-val prem-1">Dedicated shop or warehouse</span>
+                                        <span class="biz-val prem-2">Shared or market stall</span>
+                                        <span class="biz-val prem-3">No fixed premises</span>
+                                        <span class="biz-val prem-4">Online only</span>
+                                        <svg class="biz-select-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                            fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polyline points="6 9 12 15 18 9"></polyline>
+                                        </svg>
+                                    </button>
+                                    <ul class="dropdown-menu biz-dropdown-menu">
+                                        <li><label for="prem-1" class="dropdown-item">Dedicated shop or
+                                                warehouse</label></li>
+                                        <li><label for="prem-2" class="dropdown-item">Shared or market stall</label>
+                                        </li>
+                                        <li><label for="prem-3" class="dropdown-item">No fixed premises</label></li>
+                                        <li><label for="prem-4" class="dropdown-item">Online only</label></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="biz-form-group">
+                                <label for="bizYears">Years trading</label>
+                                <input type="number" id="bizYears" name="years_trading" placeholder="3" min="0"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- State -->
+                        <div class="biz-form-group">
+                            <label>State</label>
+                            <div class="dropdown biz-dropdown">
+                                <input type="radio" name="state" id="st-0" value="" checked hidden>
+                                <input type="radio" name="state" id="st-1" value="Lagos" hidden>
+                                <input type="radio" name="state" id="st-2" value="Abuja" hidden>
+                                <input type="radio" name="state" id="st-3" value="Port Harcourt" hidden>
+                                <input type="radio" name="state" id="st-4" value="Kano" hidden>
+                                <input type="radio" name="state" id="st-5" value="Oyo" hidden>
+                                <input type="radio" name="state" id="st-6" value="Ogun" hidden>
+                                <input type="radio" name="state" id="st-7" value="Abia" hidden>
+                                <input type="radio" name="state" id="st-8" value="Akwa Ibom" hidden>
+                                <input type="radio" name="state" id="st-9" value="Delta" hidden>
+                                <input type="radio" name="state" id="st-10" value="Anambra" hidden>
+                                <input type="radio" name="state" id="st-11" value="Enugu" hidden>
+                                <button class="biz-select-trigger" type="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <span class="biz-val st-0">Select state</span>
+                                    <span class="biz-val st-1">Lagos</span>
+                                    <span class="biz-val st-2">Abuja</span>
+                                    <span class="biz-val st-3">Port Harcourt</span>
+                                    <span class="biz-val st-4">Kano</span>
+                                    <span class="biz-val st-5">Oyo</span>
+                                    <span class="biz-val st-6">Ogun</span>
+                                    <span class="biz-val st-7">Abia</span>
+                                    <span class="biz-val st-8">Akwa Ibom</span>
+                                    <span class="biz-val st-9">Delta</span>
+                                    <span class="biz-val st-10">Anambra</span>
+                                    <span class="biz-val st-11">Enugu</span>
+                                    <svg class="biz-select-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </button>
+                                <ul class="dropdown-menu biz-dropdown-menu biz-state-menu">
+                                    <li><label for="st-1" class="dropdown-item">Lagos</label></li>
+                                    <li><label for="st-2" class="dropdown-item">Abuja</label></li>
+                                    <li><label for="st-3" class="dropdown-item">Port Harcourt</label></li>
+                                    <li><label for="st-4" class="dropdown-item">Kano</label></li>
+                                    <li><label for="st-5" class="dropdown-item">Oyo</label></li>
+                                    <li><label for="st-6" class="dropdown-item">Ogun</label></li>
+                                    <li><label for="st-7" class="dropdown-item">Abia</label></li>
+                                    <li><label for="st-8" class="dropdown-item">Akwa Ibom</label></li>
+                                    <li><label for="st-9" class="dropdown-item">Delta</label></li>
+                                    <li><label for="st-10" class="dropdown-item">Anambra</label></li>
+                                    <li><label for="st-11" class="dropdown-item">Enugu</label></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Separate Div 1: Submit Button (Outside </form>, Linked via form="bizEnquiryForm") -->
+                    <div class="biz-enquiry-action">
+                        <button type="submit" form="bizEnquiryForm" class="biz-enquiry-submit">Request a call
+                            back</button>
+                    </div>
+
+                    <!-- Separate Div 2: Privacy Disclaimer (Outside </form>) -->
+                    <div class="biz-enquiry-disclaimer">
+                        <p class="biz-enquiry-legal">
+                            By submitting, you agree that FairMoney may contact you about FairMoney Business products.
+                            See our <a href="#">Privacy Policy</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Frequently Asked Questions Section (Bootstrap Tabs + Bootstrap Accordions) -->
+    <section class="biz-faq-section">
+        <div class="container biz-faq-cont">
+            <h2>Frequently asked Questions</h2>
+
+            <!-- 5 Category Filter Pills (Bootstrap Nav Pills) -->
+            <ul class="nav nav-pills biz-faq-tabs justify-content-center" id="bizFaqTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link biz-faq-tab active" id="tab-general" data-bs-toggle="pill"
+                        data-bs-target="#pane-general" type="button" role="tab" aria-controls="pane-general"
+                        aria-selected="true">General</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link biz-faq-tab" id="tab-account" data-bs-toggle="pill"
+                        data-bs-target="#pane-account" type="button" role="tab" aria-controls="pane-account"
+                        aria-selected="false">Business Account</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link biz-faq-tab" id="tab-pos" data-bs-toggle="pill" data-bs-target="#pane-pos"
+                        type="button" role="tab" aria-controls="pane-pos" aria-selected="false">POS
+                        Payments</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link biz-faq-tab" id="tab-loans" data-bs-toggle="pill"
+                        data-bs-target="#pane-loans" type="button" role="tab" aria-controls="pane-loans"
+                        aria-selected="false">Business Loans</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link biz-faq-tab" id="tab-savings" data-bs-toggle="pill"
+                        data-bs-target="#pane-savings" type="button" role="tab" aria-controls="pane-savings"
+                        aria-selected="false">Business Savings</button>
+                </li>
+            </ul>
+
+            <!-- Tab Panes -->
+            <div class="tab-content" id="bizFaqTabContent">
+                <!-- 1. General Tab (Active by Default) -->
+                <div class="tab-pane fade show active" id="pane-general" role="tabpanel" aria-labelledby="tab-general">
+                    <div class="accordion biz-faq-accordion" id="accGeneral">
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#genQ1" aria-expanded="false"
+                                    aria-controls="genQ1">
+                                    Is FairMoney Business a licensed bank?
+                                </button>
+                            </h3>
+                            <div id="genQ1" class="accordion-collapse collapse" data-bs-parent="#accGeneral">
+                                <div class="accordion-body biz-faq-answer">
+                                    Yes. FairMoney Business operates under FairMoney Microfinance Bank, which is
+                                    licensed
+                                    and regulated by the Central Bank of Nigeria (CBN). This means our operations follow
+                                    the regulatory standards set for financial institutions in Nigeria.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#genQ2" aria-expanded="false"
+                                    aria-controls="genQ2">
+                                    What services does FairMoney Business offer?
+                                </button>
+                            </h3>
+                            <div id="genQ2" class="accordion-collapse collapse" data-bs-parent="#accGeneral">
+                                <div class="accordion-body biz-faq-answer">
+                                    FairMoney Business offers business banking accounts, POS terminals, business loans,
+                                    savings products, and a merchant dashboard for managing your finances.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#genQ3" aria-expanded="false"
+                                    aria-controls="genQ3">
+                                    How can I apply for a loan with FairMoney Business?
+                                </button>
+                            </h3>
+                            <div id="genQ3" class="accordion-collapse collapse" data-bs-parent="#accGeneral">
+                                <div class="accordion-body biz-faq-answer">
+                                    You can apply for a business loan directly through the FairMoney Business app.
+                                    Download the app, complete verification, and submit your loan application.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Business Account Tab -->
+                <div class="tab-pane fade" id="pane-account" role="tabpanel" aria-labelledby="tab-account">
+                    <div class="accordion biz-faq-accordion" id="accAccount">
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#accQ1" aria-expanded="false"
+                                    aria-controls="accQ1">
+                                    How do I open a FairMoney Business account?
+                                </button>
+                            </h3>
+                            <div id="accQ1" class="accordion-collapse collapse" data-bs-parent="#accAccount">
+                                <div class="accordion-body biz-faq-answer">
+                                    Download the FairMoney Business app, sign up with your business details, and
+                                    complete
+                                    KYC verification.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#accQ2" aria-expanded="false"
+                                    aria-controls="accQ2">
+                                    Will I be charged any fee for registering a Business account?
+                                </button>
+                            </h3>
+                            <div id="accQ2" class="accordion-collapse collapse" data-bs-parent="#accAccount">
+                                <div class="accordion-body biz-faq-answer">
+                                    Registering a business account is completely free.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. POS & Payments Tab -->
+                <div class="tab-pane fade" id="pane-pos" role="tabpanel" aria-labelledby="tab-pos">
+                    <div class="accordion biz-faq-accordion" id="accPos">
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#posQ1" aria-expanded="false"
+                                    aria-controls="posQ1">
+                                    How do I get a FairMoney POS terminal?
+                                </button>
+                            </h3>
+                            <div id="posQ1" class="accordion-collapse collapse" data-bs-parent="#accPos">
+                                <div class="accordion-body biz-faq-answer">
+                                    Open a FairMoney Business account, then request a POS terminal through the app or
+                                    contact our business team.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Business Loans Tab -->
+                <div class="tab-pane fade" id="pane-loans" role="tabpanel" aria-labelledby="tab-loans">
+                    <div class="accordion biz-faq-accordion" id="accLoans">
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#loanQ1" aria-expanded="false"
+                                    aria-controls="loanQ1">
+                                    What types of business loans are available?
+                                </button>
+                            </h3>
+                            <div id="loanQ1" class="accordion-collapse collapse" data-bs-parent="#accLoans">
+                                <div class="accordion-body biz-faq-answer">
+                                    FairMoney Business offers working capital loans and asset-backed financing to help
+                                    businesses grow.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 5. Business Savings Tab -->
+                <div class="tab-pane fade" id="pane-savings" role="tabpanel" aria-labelledby="tab-savings">
+                    <div class="accordion biz-faq-accordion" id="accSavings">
+                        <div class="accordion-item biz-faq-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed biz-faq-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#savQ1" aria-expanded="false"
+                                    aria-controls="savQ1">
+                                    What are the savings interest rates?
+                                </button>
+                            </h3>
+                            <div id="savQ1" class="accordion-collapse collapse" data-bs-parent="#accSavings">
+                                <div class="accordion-body biz-faq-answer">
+                                    FairSave offers up to 15% p.a. with flexible access. FairLock offers up to 21% p.a.
+                                    on
+                                    fixed deposits from 7 to 365 days.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Full-Width Dark Green "View more" Pill Button -->
+            <div class="biz-faq-footer">
+                <a href="#" class="btn biz-faq-more">View more</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="foot foot-business">
+        <div class="footer-box">
+            <!-- Column 1: Brand, Address, Contact & Socials -->
+            <div class="footer-brand">
+                <a href="#" class="ft-logo biz-ft-logo">
+                    <div class="biz-logo-row">
+                        <img src="fairmoney icon-footer-biz.png" alt="" class="lg-alone">
+                        <img src="fairmoney logo-footer-biz.png" alt="" class="lg-text">
+                    </div>
+                </a>
+                <span class="biz-sub-label">Business</span>
+
+                <p class="brd-address">28 Pade Odanye Close,<br>
+                    Adeniyi Jones, Ikeja, Lagos
+                </p>
+
+                <div class="biz-contact">
+                    <a href="mailto:help@fairmoney.io">help@fairmoney.io</a>
+                    <p>0700 036 2362 / 0201 700 1276</p>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17">
+                            </path>
+                            <path d="m10 15 5-3-5-3z"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <p class="copyright">All rights reserved. © 2026 FairMoney</p>
+            </div>
+
+            <!-- Column 2: Licensed By & Deposits Insured By White Pill Badges -->
+            <div class="second-column">
+                <div class="commercial">
+                    <p class="licensed-text">Licensed By</p>
+                    <div class="biz-badge-pill">
+                        <img src="cbn-logo-official.png" alt="CBN" class="biz-cbn-icon">
+                        <span class="biz-cbn-label">Central Bank of Nigeria</span>
+                    </div>
+                </div>
+                <div class="insurance">
+                    <p class="depo-text">Deposits Insured By</p>
+                    <div class="biz-badge-pill">
+                        <img src="NDIC-logo.png" alt="NDIC" class="biz-ndic-icon">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 3: Menu -->
+            <div class="third-column">
+                <h4 class="h4-text">Menu</h4>
+                <ul class="link-details">
+                    <li><a href="../../landing_page/index.html" class="c-text">Home</a></li>
+                    <li><a href="#" class="c-text">About Us</a></li>
+                    <li><a href="#" class="c-text">Contact Us</a></li>
+                    <li><a href="#" class="c-text">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Products -->
+            <div class="fourth-column">
+                <h4 class="h4-text">Products</h4>
+                <ul class="product-details">
+                    <li><a href="#" class="c-text">Business Banking</a></li>
+                    <li><a href="#" class="c-text">Business Loans</a></li>
+                    <li><a href="../../page 5/savings.html" class="c-text">Business Savings</a></li>
+                    <li><a href="#" class="c-text">Business POS</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 5: Legal & Compliance -->
+            <div class="fifth-column">
+                <h4 class="h4-text">Legal & Compliance</h4>
+                <ul class="legal-details">
+                    <li><a href="#" class="c-text">Terms and Conditions</a></li>
+                    <li><a href="#" class="c-text">Privacy Policy</a></li>
+                    <li><a href="#" class="c-text">Cookie Policy</a></li>
+                    <li><a href="#" class="c-text">Whistleblower Policy</a></li>
+                    <li><a href="#" class="c-text">Security</a></li>
+                    <li><a href="#" class="c-text">Cookie Preferences</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

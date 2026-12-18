@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="http://googleapis.com">
+</head>
+
+<body>
+    <header class="py-3 px-2 px-md-4">
+        <nav class="navbar navbar-expand-md fairmoney-navbar mx-auto">
+            <div class="container-fluid px-3 px-lg-4 d-flex align-items-center">
+
+                <div class="d-flex align-items-center gap-2">
+                    <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#fairmoneyNav" aria-controls="fairmoneyNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <a class="navbar-brand d-flex align-items-center" href="./index.html">
+                        <img src="fairmoney-logo-DR-jkARz (1).png" alt="FairMoney" class="brand-logo-img" />
+                        <img src="fairmony logo-inspect.png" alt="FairMoney" class="brand-icon-only" />
+                    </a>
+                </div>
+
+                <a href="#" class="btn btn-download rounded-pill px-4 py-2 order-md-3 ms-auto ms-md-0">
+                    Download the app
+                </a>
+
+                <!-- Nav Links & Right Actions -->
+                <div class="collapse navbar-collapse gap-3 order-md-2" id="fairmoneyNav">
+
+                    <!-- Left Navigation Items -->
+                    <ul class="navbar-nav me-auto  ms-md-3 align-items-md-center gap-2">
+
+                        <!-- PERSONAL DROPDOWN -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-personal dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside"
+                                aria-expanded="false">
+                                <img src="personal-icon.svg" alt="" class="nav-link-icon" />
+                                <span class="p-text">Personal</span>
+                                <img src="chevron-down-solid-full green.svg" alt="" class="p-icon" />
+                            </a>
+
+                            <div class="dropdown-menu personal-menu border-0 shadow-lg p-0 mt-2">
+                                <ul class="list-unstyled mb-0 p-3 personal-list">
+
+                                    <!-- Banking -->
+                                    <li>
+                                        <a href="../page 4/banking/banking.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy"><img src="banking icon.svg" alt=""
+                                                    class="fa-svg-white" /></span>
+                                            <span class="item-label">Banking</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Lending (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-green">
+                                                    <img src="lending icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Lending</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Lending">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-green border-0" shadow-lg>
+                                                <h3 class="fw-bold mb-3">Lending</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Lending Overview</a></li>
+                                                    <li><a href="#">FlexiCredit</a></li>
+                                                    <li><a href="#">Consumer Loans</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <!-- Savings (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-blue">
+                                                    <img src="savings icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Savings</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Savings">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-blue border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Savings</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Savings Overview</a></li>
+                                                    <li><a href="#">FairLock</a></li>
+                                                    <li><a href="#">FairSave</a></li>
+                                                    <li><a href="#">FairTarget</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Help and Support (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-teal">
+                                                    <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Help and Support</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Help and Support">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-dark border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Help and Support</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Contact Us</a></li>
+                                                    <li><a href="#">FAQs</a></li>
+                                                    <li><a href="#">Privacy Policy</a></li>
+                                                    <li><a href="#">Terms and Conditions</a></li>
+                                                    <li><a href="#">FlexiCredit Terms and Conditions</a></li>
+                                                    <li><a href="#">Whistleblower Policy</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+
+                        <!-- BUSINESS DROPDOWN (2-COLUMN MEGA MENU) -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-business dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="briefcase-business.svg" alt="" class="nav-link-icon" />
+                                <span class="b-text">Business</span>
+                                <img src="chevron-down-solid-full.svg" alt="" class="b-icon" />
+                            </a>
+
+                            <div class="dropdown-menu business-menu border-0 shadow-lg p-3 p-md-4 mt-2">
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <a href="../page 2/business/business.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="fairmoney biz icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">FairMoney Business</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="banking icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Banking</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="payment and pos icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Payments & POS</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz loan icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Loans</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="../page 5/savings.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz savings icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Savings</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Help and Support</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="termncond icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Terms and Conditions</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+                    <!-- Currency Dropdown -->
+                    <div class="dropdown currency-dropdown me-md-2">
+                        <button class="btn currency-btn dropdown-toggle d-flex align-items-center gap-2" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                            <span class="fw-semibold">NGN</span>
+                            <img src="chevron-down-solid-full.svg" alt="" class="c-icon" />
+                        </button>
+
+                        <ul class="dropdown-menu dropdown-menu-end currency-menu border-0 shadow-lg p-2 mt-2">
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                                    <span class="fw-halfbold">NGN</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="UGA logo.svg" alt="UGA" class="flag-icon" />
+                                    <span class="fw-halfbold">UGA</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="ZMB logo.svg" alt="ZMB" class="flag-icon" />
+                                    <span class="fw-halfbold">ZMB</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+        <div class="mobile-header-wrapper">
+            <nav class="navbar fairmoney-mobile-bar">
+                <div class="container-fluid px-3 d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn p-1 border-0 shadow-none mobile-open-btn" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#mobileGreenDrawer"
+                            aria-controls="mobileGreenDrawer" aria-expanded="false" aria-label="Open menu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <a href="./index.html" class="d-flex align-items-center">
+                            <img src="fairmony logo-inspect.png" alt="FairMoney" class="mobile-brand-icon" />
+                        </a>
+                    </div>
+
+                    <a href="#" class="btn btn-download mobile-download-btn rounded-pill">
+                        Download
+                    </a>
+                </div>
+            </nav>
+
+            <div class="collapse mobile-green-drawer" id="mobileGreenDrawer">
+                <div class="drawer-inner d-flex flex-column h-100">
+
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <a href="./index.html" class="drawer-brand-text text-decoration-none">FairMoney</a>
+                        <button type="button" class="btn-close btn-close-white shadow-none" data-bs-toggle="collapse"
+                            data-bs-target="#mobileGreenDrawer" aria-label="Close menu"></button>
+                    </div>
+
+                    <ul class="nav nav-pills drawer-tabs gap-2 mb-4" id="mobileDrawerTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="mob-personal-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-personal-pane" type="button" role="tab" aria-selected="true">
+                                Personal
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="mob-business-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-business-pane" type="button" role="tab" aria-selected="false">
+                                Business
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content flex-grow-1 overflow-auto" id="mobileDrawerTabContent">
+
+                        <div class="tab-pane fade show active" id="mob-personal-pane" role="tabpanel">
+                            <a href="./index.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <div class="drawer-accordion" id="personalDrawerAccordion">
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accBorrow"
+                                        aria-expanded="false">
+                                        <span>Borrow & Grow</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accBorrow" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Personal Loans</a></li>
+                                            <li><a href="#">FlexiCredit</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accSave"
+                                        aria-expanded="false">
+                                        <span>Save & Invest</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accSave" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Savings Overview</a></li>
+                                            <li><a href="#">FairLock</a></li>
+                                            <li><a href="#">FairSave</a></li>
+                                            <li><a href="#">FairTarget</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <a href="..//page 4/banking/banking.html"
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100 text-decoration-none">
+                                        <span class="bnkhover">Banking</span>
+                                    </a>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accHelp"
+                                        aria-expanded="false">
+                                        <span>Help</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accHelp" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Blog</a></li>
+                                            <li><a href="#">FAQs</a></li>
+                                            <li><a href="#">Contact Us</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="mob-business-pane" role="tabpanel">
+                            <a href="../page 2/business/business.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney Business</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <ul class="list-unstyled drawer-business-list mb-0">
+                                <li><a href="#">Business Banking</a></li>
+                                <li><a href="#">Payments & POS</a></li>
+                                <li><a href="#">Business Loans</a></li>
+                                <li><a href="../page 5/savings.html">Business Savings</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Help and Support</a></li>
+                                <li><a href="#">Terms and Conditions</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="sec-one">
+        <h1 class="smarter-text">Smarter Banking Starts Here</h1>
+        <P class="access-text">Access credit smoothly. Build stronger savings. Enjoy banking without friction.</P>
+        <div class="down-load">
+            <button class="btn-downld">Download the app</button>
+            <button class="btn-start">Start without downloading</button>
+        </div>
+        <div class="pt-three">
+            <img src="hero-home-man-phone-.webp" alt="" class="w-full">
+        </div>
+        <div class="heroapp-icon">
+            <img src="google-play-button-new-.svg" alt="" class="g-pay">
+            <img src="app-store-button-new-.svg" alt="" class="a-store">
+            <img src="qr-code-section-.png" alt="" class="q-code">
+        </div>
+    </section>
+    <section class="cont-two">
+        <div class="sec-two">
+            <div class="top">
+                <div class="top-one">
+                    <div class="twnty-logo">
+                        <img src="20million-icon.svg" alt="" class="million-logo">
+                    </div>
+                    <h3>20 Million</h3>
+                    <p>Users Worldwide have achieved financial stability using FairMoney.</p>
+                </div>
+                <div class="top-two">
+                    <div class="star-logo">
+                        <img src="star-icon.svg" alt="" class="st-logo">
+                    </div>
+                    <h3>4.6</h3>
+                    <p>Rated 4.6 on App Store and Play Store.</p>
+                </div>
+                <div class="top-three">
+                    <img src="ft-icon-container.svg" alt="" class="ftext-logo">
+                    <h3>Financial Times</h3>
+                    <p>20 Fastest Growing Companies in Africa (2024)</p>
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="bottom-one">
+                    <div class="cbn">
+                        <img src="cbn-logo-updated.png" alt="" class="cbn-lg">
+                    </div>
+                    <h3>Licensed by CBN</h3>
+                    <p>FairMoney is fully licensed and regulated by the Central Bank of Nigeria.</p>
+                </div>
+                <div class="bottom-two">
+                    <div class="ndic">
+                        <img src="ndic-logo-updated.png" alt="" class="ndic-lg">
+                    </div>
+                    <h3>NDIC</h3>
+                    <p>Deposits are insured by the Nigeria Deposit Insurance Corporation (NDIC).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bank-section">
+        <div class="bank-head">
+            <h2>Banking that supports <em>you</em></h2>
+            <p>Designed to fit into your everyday life</p>
+        </div>
+        <div class=" carousel slide bank-slide" id="bankCarousel" data-bs-ride="carousel" data-bs-interval="3000"
+            data-bs-touch="true">
+            <!-- data-bs-wrap="false -->
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="great-banking.png" alt="Great Banking">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Great Banking</h3>
+                                <p>Send and receive money, pay bills, and manage your account easily with a smart
+                                    current
+                                    account.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="seamless-loans.png" alt="Seamless loans">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Seamless Loans</h3>
+                                <p>Get fast access to personal loans with flexible repayment options, right when you
+                                    need it.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="consumer-loan.webp" alt="Consumer loan">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Consumer Loans</h3>
+                                <p>Borrow up to ₦10 million against your salary, with no collateral and repayments
+                                    spread over up to 12 months.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="easy-savings.png" alt="Easy saving">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Easy Savings</h3>
+                                <p>Grow your money with high-interest savings designed around your goals.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <!-- cards 2, 3, 4 with the same markup -->
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="seamless-loans.png" alt="Seamless loan">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Seamless Loans</h3>
+                                <p>Get fast access to personal loans with flexible repayment options, right when you
+                                    need it.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="consumer-loan.webp" alt="Consumer loan">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Consumer Loans</h3>
+                                <p>Borrow up to ₦10 million against your salary, with no collateral and repayments
+                                    spread over up to 12 months.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="easy-savings.png" alt="Easy saving">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Easy Savings</h3>
+                                <p>Grow your money with high-interest savings designed around your goals.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="flexicredit.png" alt="Flexicredit">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Flexible Credit</h3>
+                                <p>Access a flexible credit line and pay interest only on what you use.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <!-- cards 2, 3, 4, 5 -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="consumer-loan.webp" alt="Consumer loan">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Consumer Loans</h3>
+                                <p>Borrow up to ₦10 million against your salary, with no collateral and repayments
+                                    spread over up to 12 months.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="easy-savings.png" alt="Easy saving">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Easy Savings</h3>
+                                <p>Grow your money with high-interest savings designed around your goals.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="flexicredit.png" alt="Flexicredit">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Flexible Credit</h3>
+                                <p>Access a flexible credit line and pay interest only on what you use.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="card-.png" alt="Card">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Cards</h3>
+                                <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <!-- cards 2, 3, 4, 5 -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="easy-savings.png" alt="Easy saving">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Easy Savings</h3>
+                                <p>Grow your money with high-interest savings designed around your goals.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="flexicredit.png" alt="Flexicredit">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Flexible Credit</h3>
+                                <p>Access a flexible credit line and pay interest only on what you use.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="card-.png" alt="Card">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Cards</h3>
+                                <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="bills-payment.png" alt="Bill payment">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Bill Payments</h3>
+                                <p>Pay bills in seconds and earn cashback on every transaction.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <!-- cards 2, 3, 4, 5 -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="flexicredit.png" alt="Flexicredit">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Flexible Credit</h3>
+                                <p>Access a flexible credit line and pay interest only on what you use.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="card-.png" alt="Card">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Cards</h3>
+                                <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="bills-payment.png" alt="Bill payment">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Bill Payments</h3>
+                                <p>Pay bills in seconds and earn cashback on every transaction.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="great-banking.png" alt="Great banking">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Great Banking</h3>
+                                <p>Send and recieve money, pay bills, and manage your account easily with a smart
+                                    current account.
+                                </p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- cards 2, 3, 4, 5 -->
+                </div>
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="card-.png" alt="6">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Cards</h3>
+                                <p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="bills-payment.png" alt="7">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Bill Payments</h3>
+                                <p>Pay bills in seconds and earn cashback on every transaction.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="great-banking.png" alt="1">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Great Banking</h3>
+                                <p>Send and receive money, pay bills, and manage your account easily with a smart
+                                    current
+                                    account.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="seamless-loans.png" alt="2">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Seamless Loans</h3>
+                                <p>Get fast access to personal loans with flexible repayment options, right when you
+                                    need
+                                    it.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <!-- cards 2, 3, 4, 5 -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="bank-row">
+                        <a href="#" class="bank-card">
+                            <img src="bills-payment.png" alt="7">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Bill Payments</h3>
+                                <p>Pay bills in seconds and earn cashback on every transaction.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="great-banking.png" alt="1">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Great Banking</h3>
+                                <p>Send and receive money, pay bills, and manage your account easily with a smart
+                                    current
+                                    account.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="seamless-loans.png" alt="2">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Seamless Loans</h3>
+                                <p>Get fast access to personal loans with flexible repayment options, right when you
+                                    need
+                                    it.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                        <a href="#" class="bank-card">
+                            <img src="consumer-loan.webp" alt="3">
+                            <span class="bank-arrow">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </span>
+                            <div class="bank-text">
+                                <h3>Consumer Loans</h3>
+                                <p>Borrow up to ₦10 million against your salary, with no collateral and repayments
+                                    spread
+                                    over up to 12 months.</p>
+                                <span class="bank-more">Learn more</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- comes here -->
+            </div>
+
+        </div>
+
+        <div class="bank-controls">
+            <button class="bank-btn bank-prev" type="button" data-bs-target="#bankCarousel" data-bs-slide="prev"
+                aria-label="Previous">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button class="bank-btn bank-next" type="button" data-bs-target="#bankCarousel" data-bs-slide="next"
+                aria-label="Next">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+    </section>
+    <section class="sec-four">
+        <div class="secfour-cont">
+            <h2>Open a FairMoney account in 3 easy steps</h2>
+            <div class="secfour-btn">
+                <a href=""><img src="google-play-button-secfour.png" alt=""></a>
+                <a href=""><img src="app-store-button-secfour.png" alt=""></a>
+            </div>
+            <div class="secfour-btn-two">
+                <a href="#" class="control-spin"><img src="googleplay-logo.png" alt=""><span class="spin-a">Google Play</span></a>
+                <a href="#" class="control-spin"><img src="seclast-appleicon.svg" alt=""><span class="spin-a">App Store</span></a>
+            </div>
+            <div class="secfour-grid">
+                <!-- gap-4 gap-lg-5 -->
+                <div class="grid-A ">
+                    <div class="firststep">
+                        <div class="firstep-icon">
+                            <img src="secfour-icon1.png" alt="">
+                            <div class="step-line"></div>
+                        </div>
+                        <!-- <div class="border">|</div> -->
+                        <div class="firstep-content">
+                            <p class="p-one">Step 1</p>
+                            <h3>Download the FairMoney App</h3>
+                            <p class="p-two">Get started by downloading FairMoney from the App Store or Google Play.</p>
+                        </div>
+                    </div>
+                    <div class="secondstep">
+                        <div class="secndstep-icon">
+                            <img src="secfour-icon2.png" alt="">
+                            <div class="step-line"></div>
+                        </div>
+                        <!-- <div class="border">|</div> -->
+                        <div class="secndstep-content">
+                            <p class="p-one">Step 2</p>
+                            <h3>Complete your verification</h3>
+                            <p class="p-two">Verify your details in minutes and set up your account securely.</p>
+                        </div>
+                    </div>
+                    <div class="thirdstep">
+                        <div class="thrdstep-icon">
+                            <img src="secfour-icon3.png" alt="">
+                        </div>
+                        <!-- <div class="border">|</div> -->
+                        <div class="thrdstep-content">
+                            <p class="p-one">Step 3</p>
+                            <h3>Start banking</h3>
+                            <p class="p-two">Send money, pay bills, save, and access credit instantly.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid-B"><img src="phone-mockup-cta-sec-4.png" alt=""></div>
+            </div>
+        </div>
+    </section>
+    <section class="testimony">
+        <h2 class="testi-title">
+            <span class="t-part">Join 10M+ Nigerians</span>
+            <span class="t-part">who trust us</span>
+        </h2>
+        <div id="testiCarousel" class="carousel-slide" data-bs-ride="carousel" data-bs-interval="5000"
+            data-bs-pause="false">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="testi-row">
+                        <img src="sarah-1.png" alt="">
+                        <img src="daniel-2.png" alt="" class="d-none d-md-block">
+                        <img src="chuka-3.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="amaka-4.png" alt="" class="d-none d-lg-block"> -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testi-row">
+                        <img src="daniel-2.png" alt="">
+                        <img src="chuka-3.png" alt="" class="d-none d-md-block">
+                        <img src="amaka-4.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="michael-5.png" alt="" class="d-none d-lg-block"> -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testi-row">
+                        <img src="chuka-3.png" alt="">
+                        <img src="amaka-4.png" alt="" class="d-none d-md-block">
+                        <img src="michael-5.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="grace-6.png" alt="" class="d-none d-lg-block"> -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testi-row">
+                        <img src="amaka-4.png" alt="">
+                        <img src="michael-5.png" alt="" class="d-none d-md-block">
+                        <img src="grace-6.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="sarah-1.png" alt="" class="d-none d-lg-block"> -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testi-row">
+                        <img src="michael-5.png" alt="">
+                        <img src="grace-6.png" alt="" class="d-none d-md-block">
+                        <img src="sarah-1.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="daniel-2.png" alt="" class="d-none d-lg-block"> -->
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="testi-row">
+                        <img src="grace-6.png" alt="">
+                        <img src="sarah-1.png" alt="" class="d-none d-md-block">
+                        <img src="daniel-2.png" alt="" class="d-none d-lg-block">
+                        <!-- <img src="chuka-3.png" alt="" class="d-none d-md-block"> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testi-controls">
+            <button class="testi-btn" type="button" data-bs-target="#testiCarousel" data-bs-slide="prev"
+                aria-label="Previous">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button class="testi-btn testi-btn-next" type="button" data-bs-target="#testiCarousel" data-bs-slide="next"
+                aria-label="Next">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+    </section>
+    <section class="seclast">
+        <div class="maxwidth">
+            <!-- <img src="Pastel Mint Wave Pattern.png" alt=""> -->
+            <h2>Take control of your money today</h2>
+            <p>Borrow, save, and manage your finances with one secure banking app. Download the FairMoney app on Play
+                Store or App Store</p>
+            <div class="money-control">
+                <a href="#" class="control-b"><img src="googleplay-logo.png" alt=""><span class="spn-a">Google
+                        Play</span></a>
+                <a href="#" class="control-b"><img src="seclast-appleicon.svg" alt=""><span class="spn-a">App
+                        Store</span></a>
+            </div>
+        </div>
+    </section>
+    <footer class="foot">
+        <div class="footer-box">
+            <div class="footer-brand">
+                <a href="#" class="ft-logo">
+                    <img src="fairmoney-ft-lg.png" alt="" class="lg-alone">
+                    <img src="fairmoney-ft-lg-mk.png" alt="" class="lg-text">
+                </a>
+                <p class="brd-address">28 Pade Odanye Close,
+                    Adeniyi Jones, Ikeja, Lagos
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-linkedin h-4 w-4">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-facebook h-4 w-4">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-instagram h-4 w-4">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-youtube h-4 w-4">
+                            <path
+                                d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17">
+                            </path>
+                            <path d="m10 15 5-3-5-3z"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="applink-download">
+                    <a href="#" class="link-bg"><img src="googleplay-logo.png" alt=""><span class="spn">Google
+                            Play</span></a>
+                    <a href="#" class="link-bg"><img src="applestore-logo.png" alt=""><span class="spn">App
+                            Store</span></a>
+                </div>
+                <p class="copyright">All rights reserved. © 2026 FairMoney
+                </p>
+            </div>
+            <div class="second-column">
+                <div class="commercial">
+                    <p class="licensed-text">Licensed By</p>
+                    <div class="bank-flex">
+                        <img src="licensed-logo.png" alt="" class="licen-logo">
+                        <img src="cbn-logo-official.png" alt="" class="cbn-logo">
+                        <span class="cbn-text">Central Bank Of Nigeria</span>
+                    </div>
+                </div>
+                <div class="insurance">
+                    <p class="depo-text">Deposits Insured By</p>
+                    <div class="insure-logo">
+                        <img src="insurance-very-logo.png" alt="" class="insure-auth">
+                        <img src="NDIC-logo.png" alt="" class="ndic-auth">
+                    </div>
+                </div>
+            </div>
+            <div class="third-column">
+                <h4 class="h4-text">Link</h4>
+                <ul class="link-details">
+                    <li><a href="index.html" class="c-text">Home</a></li>
+                    <li><a href="../page 2/business/business.html" class="c-text">Fairmoney Business</a></li>
+                    <li><a href="../page 3/asset-finance/asset-finance.html" class="c-text">Asset Finance</a></li>
+                    <li><a href="#" class="c-text">Our Company</a></li>
+                    <li><a href="#" class="c-text">Contact Us</a></li>
+                    <li><a href="#" class="c-text">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="fourth-column">
+                <h4 class="h4-text">Products</h4>
+                <ul class="product-details">
+                    <li><a href="../page 4/banking/banking.html" class="c-text">Banking</a></li>
+                    <li><a href="#" class="c-text">Personal Loans</a></li>
+                    <li><a href="#" class="c-text">Business Loans</a></li>
+                    <li><a href="../page 5/savings.html" class="c-text">Savings</a></li>
+                    <li><a href="#" class="c-text">FlexiCredit</a></li>
+                </ul>
+            </div>
+            <div class="fifth-column">
+                <h4 class="h4-text">Legal & Compliance</h4>
+                <ul class="legal-details">
+                    <li><a href="#" class="c-text">Terms and Conditions</a></li>
+                    <li><a href="#" class="c-text">Privacy Policy</a></li>
+                    <li><a href="#" class="c-text">Cookie Policy</a></li>
+                    <li><a href="#" class="c-text">Whistleblower Policy</a></li>
+                    <li><a href="#" class="c-text">FlexiCredit Terms and Conditions</a></li>
+                    <li><a href="#" class="c-text">Cookie Preferences</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="asset-finance.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="http://googleapis.com">
+</head>
+
+<body>
+    <header class="py-3 px-2 px-md-4">
+        <nav class="navbar navbar-expand-md fairmoney-navbar mx-auto">
+            <div class="container-fluid px-3 px-lg-4 d-flex align-items-center">
+
+                <div class="d-flex align-items-center gap-2">
+                    <button class="navbar-toggler border-0 shadow-none p-1" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#fairmoneyNav" aria-controls="fairmoneyNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <a class="navbar-brand d-flex align-items-center" href="../../landing_page/index.html">
+                        <img src="fairmoney-logo-DR-jkARz (1).png" alt="FairMoney" class="brand-logo-img" />
+                        <img src="fairmony logo-inspect.png" alt="FairMoney" class="brand-icon-only" />
+                    </a>
+                </div>
+
+                <a href="#" class="btn btn-download rounded-pill px-4 py-2 order-md-3 ms-auto ms-md-0">
+                    Download the app
+                </a>
+
+                <!-- Nav Links & Right Actions -->
+                <div class="collapse navbar-collapse gap-3 order-md-2" id="fairmoneyNav">
+
+                    <!-- Left Navigation Items -->
+                    <ul class="navbar-nav me-auto  ms-md-3 align-items-md-center gap-2">
+
+                        <!-- PERSONAL DROPDOWN -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-personal dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside"
+                                aria-expanded="false">
+                                <img src="personal-icon.svg" alt="" class="nav-link-icon" />
+                                <span class="p-text">Personal</span>
+                                <img src="chevron-down-solid-full green.svg" alt="" class="p-icon" />
+                            </a>
+
+                            <div class="dropdown-menu personal-menu border-0 shadow-lg p-0 mt-2">
+                                <ul class="list-unstyled mb-0 p-3 personal-list">
+
+                                    <!-- Banking -->
+                                    <li>
+                                        <a href="../../page 4/banking/banking.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy"><img src="banking icon.svg" alt=""
+                                                    class="fa-svg-white" /></span>
+                                            <span class="item-label">Banking</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Lending (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-green">
+                                                    <img src="lending icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Lending</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Lending">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-green border-0" shadow-lg>
+                                                <h3 class="fw-bold mb-3">Lending</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Lending Overview</a></li>
+                                                    <li><a href="#">FlexiCredit</a></li>
+                                                    <li><a href="#">Consumer Loans</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <!-- Savings (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-blue">
+                                                    <img src="savings icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Savings</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Savings">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-blue border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Savings</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Savings Overview</a></li>
+                                                    <li><a href="#">FairLock</a></li>
+                                                    <li><a href="#">FairSave</a></li>
+                                                    <li><a href="#">FairTarget</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </li>
+
+                                    <li>
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </li>
+
+                                    <!-- Help and Support (Click Arrow to Open Sub-panel) -->
+                                    <li class="dropend has-subpanel">
+                                        <div class="menu-item d-flex align-items-center gap-3">
+                                            <a href="#"
+                                                class="d-flex align-items-center gap-3 text-decoration-none text-reset flex-grow-1">
+                                                <span class="icon-circle bg-teal">
+                                                    <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                                </span>
+                                                <span class="item-label">Help and Support</span>
+                                            </a>
+                                            <button type="button"
+                                                class="btn btn-sm p-1 border-0 shadow-none dropdown-toggle subpanel-btn"
+                                                data-bs-toggle="dropdown" aria-expanded="false"
+                                                aria-label="Toggle Help and Support">
+                                                <img src="chevron-right-solid-full.svg" alt="" class="sub-arrow" />
+                                            </button>
+                                            <div class="dropdown-menu subpanel panel-dark border-0 shadow-lg">
+                                                <h3 class="fw-bold mb-3">Help and Support</h3>
+                                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                                                    <li><a href="#">Contact Us</a></li>
+                                                    <li><a href="#">FAQs</a></li>
+                                                    <li><a href="#">Privacy Policy</a></li>
+                                                    <li><a href="#">Terms and Conditions</a></li>
+                                                    <li><a href="#">FlexiCredit Terms and Conditions</a></li>
+                                                    <li><a href="#">Whistleblower Policy</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+
+                        <!-- BUSINESS DROPDOWN (2-COLUMN MEGA MENU) -->
+                        <li class="nav-item dropdown custom-dropdown">
+                            <a class="nav-link nav-business dropdown-toggle d-flex align-items-center gap-2" href="#"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <img src="briefcase-business.svg" alt="" class="nav-link-icon" />
+                                <span class="b-text">Business</span>
+                                <img src="chevron-down-solid-full.svg" alt="" class="b-icon" />
+                            </a>
+
+                            <div class="dropdown-menu business-menu border-0 shadow-lg p-3 p-md-4 mt-2">
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <a href="../../page 2/business/business.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="fairmoney biz icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">FairMoney Business</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="banking icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Banking</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="payment and pos icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Payments & POS</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz loan icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Loans</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="../../page 5/savings.html" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="biz savings icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Business Savings</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="blog icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Blog</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="about icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">About Us</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="help and support icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Help and Support</span>
+                                        </a>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <a href="#" class="menu-item d-flex align-items-center gap-3">
+                                            <span class="icon-circle bg-navy-green">
+                                                <img src="termncond icon.svg" alt="" class="fa-svg-white" />
+                                            </span>
+                                            <span class="item-label">Terms and Conditions</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+
+                    <!-- Right Actions: Currency Selector & Download CTA -->
+                    <!-- <div
+                        class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-3 mt-3 mt-lg-0">
+                    </div> -->
+                    <!-- Currency Dropdown -->
+                    <div class="dropdown currency-dropdown me-md-2">
+                        <button class="btn currency-btn dropdown-toggle d-flex align-items-center gap-2" type="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                            <span class="fw-semibold">NGN</span>
+                            <img src="chevron-down-solid-full.svg" alt="" class="c-icon" />
+                        </button>
+
+                        <ul class="dropdown-menu dropdown-menu-end currency-menu border-0 shadow-lg p-2 mt-2">
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="NGN logo.svg" alt="NGN" class="flag-icon" />
+                                    <span class="fw-halfbold">NGN</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="UGA logo.svg" alt="UGA" class="flag-icon" />
+                                    <span class="fw-halfbold">UGA</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 rounded-2 py-2" href="#">
+                                    <img src="ZMB logo.svg" alt="ZMB" class="flag-icon" />
+                                    <span class="fw-halfbold">ZMB</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+        <div class="mobile-header-wrapper">
+            <nav class="navbar fairmoney-mobile-bar">
+                <div class="container-fluid px-3 d-flex align-items-center justify-content-between">
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn p-1 border-0 shadow-none mobile-open-btn" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#mobileGreenDrawer"
+                            aria-controls="mobileGreenDrawer" aria-expanded="false" aria-label="Open menu">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <a href="../../landing_page/index.html" class="d-flex align-items-center">
+                            <img src="fairmony logo-inspect.png" alt="FairMoney" class="mobile-brand-icon" />
+                        </a>
+                    </div>
+
+                    <a href="#" class="btn btn-download mobile-download-btn rounded-pill">
+                        Download
+                    </a>
+                </div>
+            </nav>
+
+            <div class="collapse mobile-green-drawer" id="mobileGreenDrawer">
+                <div class="drawer-inner d-flex flex-column h-100">
+
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                        <a href="../../landing_page/index.html" class="drawer-brand-text text-decoration-none">FairMoney</a>
+                        <button type="button" class="btn-close btn-close-white shadow-none" data-bs-toggle="collapse"
+                            data-bs-target="#mobileGreenDrawer" aria-label="Close menu"></button>
+                    </div>
+
+                    <ul class="nav nav-pills drawer-tabs gap-2 mb-4" id="mobileDrawerTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="mob-personal-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-personal-pane" type="button" role="tab" aria-selected="true">
+                                Personal
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="mob-business-tab" data-bs-toggle="pill"
+                                data-bs-target="#mob-business-pane" type="button" role="tab" aria-selected="false">
+                                Business
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content flex-grow-1 overflow-auto" id="mobileDrawerTabContent">
+
+                        <div class="tab-pane fade show active" id="mob-personal-pane" role="tabpanel">
+                            <a href="../../landing_page/index.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <div class="drawer-accordion" id="personalDrawerAccordion">
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accBorrow"
+                                        aria-expanded="false">
+                                        <span>Borrow & Grow</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accBorrow" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Personal Loans</a></li>
+                                            <li><a href="#">FlexiCredit</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accSave"
+                                        aria-expanded="false">
+                                        <span>Save & Invest</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accSave" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Savings Overview</a></li>
+                                            <li><a href="#">FairLock</a></li>
+                                            <li><a href="#">FairSave</a></li>
+                                            <li><a href="#">FairTarget</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <a href="../../page 4/banking/banking.html"
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100 text-decoration-none">
+                                        <span class="bnkhover">Banking</span>
+                                    </a>
+                                </div>
+
+                                <div class="drawer-acc-item">
+                                    <button
+                                        class="drawer-acc-btn d-flex align-items-center justify-content-between w-100"
+                                        type="button" data-bs-toggle="collapse" data-bs-target="#accHelp"
+                                        aria-expanded="false">
+                                        <span>Help</span>
+                                        <img src="chevron-down-solid-full-white.svg" alt="" class="drawer-chevron" />
+                                    </button>
+                                    <div id="accHelp" class="collapse" data-bs-parent="#personalDrawerAccordion">
+                                        <ul class="list-unstyled drawer-sublinks ps-2 pt-2 pb-1 mb-0">
+                                            <li><a href="#">Blog</a></li>
+                                            <li><a href="#">FAQs</a></li>
+                                            <li><a href="#">Contact Us</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="mob-business-pane" role="tabpanel">
+                            <a href="../../page 2/business/business.html" class="drawer-discover-link d-inline-flex align-items-center gap-2 mb-3">
+                                <span>Discover FairMoney Business</span>
+                                <span class="text-3xl">→</span>
+                            </a>
+
+                            <ul class="list-unstyled drawer-business-list mb-0">
+                                <li><a href="#">Business Banking</a></li>
+                                <li><a href="#">Payments & POS</a></li>
+                                <li><a href="#">Business Loans</a></li>
+                                <li><a href="../../page 5/savings.html">Business Savings</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Help and Support</a></li>
+                                <li><a href="#">Terms and Conditions</a></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <!-- FairMoto Asset Finance Hero Section -->
+    <section class="af-hero-section">
+        <div class="af-hero-cont">
+            <h1>FairMoto - Own Your Keke or Okada</h1>
+            <p class="af-hero-sub">
+                Stop renting, start owning. Get up to 90% financing on motorcycles and tricycles with
+                flexible repayment terms. Build wealth with an income-generating asset that's truly yours.
+            </p>
+
+            <div class="af-hero-cta">
+                <a href="#enquiry" class="af-hero-btn">
+                    <span>Apply for Asset Finance</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-arrow-right ml-2 h-5 w-5">
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="af-hero-media">
+                <img src="asset-finance-hero-maruwa.webp" alt="FairMoto Keke Rider" class="af-hero-img">
+            </div>
+        </div>
+    </section>
+    <!-- Asset Finance Calculator Section (100% Pure HTML + CSS + Bootstrap Dropdown) -->
+    <section class="af-calc-section" id="calculator">
+        <div class="af-calc-cont">
+            <!-- Top Pill Badge & Heading -->
+            <div class="af-calc-header">
+                <span class="af-calc-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-calculator w-5 h-5 text-primary">
+                        <rect width="16" height="20" x="4" y="2" rx="2" class="st-current" data-label="rect"></rect>
+                        <line x1="8" x2="16" y1="6" y2="6"></line>
+                        <line x1="16" x2="16" y1="14" y2="18"></line>
+                        <path d="M16 10h.01"></path>
+                        <path d="M12 10h.01"></path>
+                        <path d="M8 10h.01"></path>
+                        <path d="M12 14h.01"></path>
+                        <path d="M8 14h.01"></path>
+                        <path d="M12 18h.01"></path>
+                        <path d="M8 18h.01"></path>
+                    </svg>
+                    <span>Asset Finance Calculator</span>
+                </span>
+                <h2>Calculate Your Monthly Payments</h2>
+                <p class="af-calc-sub">See how much you'll pay monthly at 4% interest rate</p>
+            </div>
+
+            <!-- Calculator Interactive Wrapper (Radio State Drives Both Cards via CSS) -->
+            <div class="af-calc-wrapper">
+                <input type="checkbox" id="afCalcToggle" hidden>
+                <input type="radio" name="repayment_period" id="period-24" checked hidden>
+                <input type="radio" name="repayment_period" id="period-30" hidden>
+                <input type="radio" name="repayment_period" id="period-36" hidden>
+
+                <div class="af-calc-grid">
+                    <!-- Left Card: Loan Amount & Repayment Period -->
+                    <div class="af-calc-card af-card-left">
+                        <h3>Loan Amount</h3>
+
+                        <div class="af-amount-display">
+                            <strong>₦5,000,000</strong>
+                            <span>Fixed loan amount</span>
+                        </div>
+
+                        <div class="af-period-group">
+                            <label>Repayment Period</label>
+                            <div class="dropdown af-period-dropdown">
+                                <button class="af-period-trigger" type="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    <span class="af-val val-24">24 months (2 years)</span>
+                                    <span class="af-val val-30">30 months (2.5 years)</span>
+                                    <span class="af-val val-36">36 months (3 years)</span>
+                                    <svg class="af-period-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </button>
+
+                                <ul class="dropdown-menu af-period-menu">
+                                    <li>
+                                        <label for="period-24" class="dropdown-item af-period-option opt-24">
+                                            <span class="af-check">✓</span>
+                                            <span>24 months (2 years)</span>
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label for="period-30" class="dropdown-item af-period-option opt-30">
+                                            <span class="af-check">✓</span>
+                                            <span>30 months (2.5 years)</span>
+                                        </label>
+                                    </li>
+                                    <li>
+                                        <label for="period-36" class="dropdown-item af-period-option opt-36">
+                                            <span class="af-check">✓</span>
+                                            <span>36 months (3 years)</span>
+                                        </label>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="af-rate-box">
+                            <div class="af-rate-row">
+                                <span>Interest Rate</span>
+                                <strong>4% per month</strong>
+                            </div>
+                            <div class="af-rate-row">
+                                <span>Loan Period</span>
+                                <strong>
+                                    <span class="af-val val-24">24 months</span>
+                                    <span class="af-val val-30">30 months</span>
+                                    <span class="af-val val-36">36 months</span>
+                                </strong>
+                            </div>
+                        </div>
+                        <label for="afCalcToggle" class="af-calc-toggle-btn">Calculate</label>
+                    </div>
+
+
+                    <!-- Right Card: Payment Breakdown -->
+                    <div class="af-calc-card af-card-right">
+                        <h3>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-trending-up w-5 h-5 text-primary">
+                                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                                <polyline points="16 7 22 7 22 13"></polyline>
+                            </svg>
+                            <span>Payment Breakdown</span>
+                        </h3>
+
+                        <div class="af-monthly-box">
+                            <span class="af-monthly-label">Monthly Payment</span>
+                            <strong class="af-monthly-amount">
+                                <span class="af-val val-24">₦327,934</span>
+                            </strong>
+                        </div>
+
+                        <div class="af-breakdown-rows">
+                            <div class="af-breakdown-row">
+                                <span>Principal Amount</span>
+                                <strong>₦5,000,000</strong>
+                            </div>
+                            <div class="af-breakdown-divider"></div>
+                            <div class="af-breakdown-row">
+                                <span>Total Interest</span>
+                                <strong class="af-val val-24">₦2,870,420</strong>
+                            </div>
+                            <div class="af-breakdown-divider"></div>
+                            <div class="af-breakdown-row af-total-row">
+                                <span>Total Payable</span>
+                                <strong class="af-total-amount">₦7,870,420</strong>
+                            </div>
+                        </div>
+
+                        <div class="af-calc-note">
+                            <strong>Note:</strong> This is an estimate. Final terms will be confirmed during your
+                            application process based on your profile and selected vehicle.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom CTA -->
+            <div class="af-calc-footer">
+                <p>Ready to apply?</p>
+                <a href="#enquiry" class="af-calc-apply-btn">Apply Now</a>
+            </div>
+        </div>
+    </section>
+    <!-- Your Path to Vehicle Ownership Section -->
+    <section class="af-path-section">
+        <div class="af-path-cont">
+            <div class="af-path-header">
+                <h2>Your path to vehicle ownership</h2>
+                <p class="af-path-sub">Flexible financing designed for last-mile mobility operators</p>
+            </div>
+
+            <div class="af-path-grid">
+                <!-- Card 1: Up to 90% Financing -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-percent h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <line x1="19" x2="5" y1="5" y2="19"></line>
+                            <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                            <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h3>Up to 90% Financing</h3>
+                    <p>
+                        Get your keke or okada with just a 10% down payment. We finance the rest so you can start
+                        earning immediately.
+                    </p>
+                </div>
+
+                <!-- Card 2: Flexible Repayment Terms -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-calendar h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <path d="M8 2v4"></path>
+                            <path d="M16 2v4"></path>
+                            <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                            <path d="M3 10h18"></path>
+                        </svg>
+                    </div>
+                    <h3>Flexible Repayment Terms</h3>
+                    <p>
+                        Choose from 24 to 36 months repayment period. Monthly payments designed to fit your income flow.
+                    </p>
+                </div>
+
+                <!-- Card 3: Own Your Asset -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-bike h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <circle cx="18.5" cy="17.5" r="3.5"></circle>
+                            <circle cx="5.5" cy="17.5" r="3.5"></circle>
+                            <circle cx="15" cy="5" r="1"></circle>
+                            <path d="M12 17.5V14l-3-3 4-3 2 3h2"></path>
+                        </svg>
+                    </div>
+                    <h3>Own Your Asset</h3>
+                    <p>
+                        At the end of your loan, the motorcycle or tricycle is yours. Build equity while you work.
+                    </p>
+                </div>
+
+                <!-- Card 4: GPS Tracking -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-map-pin h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <path
+                                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                            </path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>GPS Tracking</h3>
+                    <p>
+                        Every vehicle comes with GPS tracking for your security and ours. Protect your investment.
+                    </p>
+                </div>
+
+                <!-- Card 5: Asset Protection -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-shield h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <path
+                                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Asset Protection</h3>
+                    <p>
+                        Your asset is collateralized and protected. We work with you to ensure successful ownership.
+                    </p>
+                </div>
+
+                <!-- Card 6: Path to Ownership -->
+                <div class="af-path-card">
+                    <div class="af-path-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-trending-up h-5 w-5 sm:h-7 sm:w-7 text-primary">
+                            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+                            <polyline points="16 7 22 7 22 13"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Path to Ownership</h3>
+                    <p>
+                        Stop renting, start owning. Build wealth with an income-generating asset that's truly yours.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Apply for Asset Finance Section (#enquiry) -->
+    <section class="af-apply-section" id="enquiry">
+        <div class="af-apply-cont">
+            <!-- Centered Header -->
+            <div class="af-apply-header">
+                <h2>Apply for Asset Finance</h2>
+                <p>
+                    Fill out the form below and our team will contact you to discuss your vehicle
+                    financing options.
+                </p>
+            </div>
+
+            <!-- 2-Column Content Grid -->
+            <div class="af-apply-grid">
+                <!-- Left Column: Contact Us + Why FairMoto? Box -->
+                <div class="af-apply-sidebar">
+                    <div class="af-contact-block">
+                        <h3>Contact Us</h3>
+
+                        <div class="af-contact-list">
+                            <div class="af-contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-phone w-5 h-5 text-primary mt-1 flex-shrink-0">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <span>+234 908 765 4321</span>
+                                </div>
+                            </div>
+
+                            <div class="af-contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-mail w-5 h-5 text-primary mt-1 flex-shrink-0">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <div>
+                                    <strong>Email</strong>
+                                    <span>assetfinance@fairmoney.io</span>
+                                </div>
+                            </div>
+
+                            <div class="af-contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-map-pin w-5 h-5 text-primary mt-1 flex-shrink-0">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <div>
+                                    <strong>Office</strong>
+                                    <span>Lagos, Nigeria</span>
+                                </div>
+                            </div>
+
+                            <div class="af-contact-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="lucide lucide-clock w-5 h-5 text-primary mt-1 flex-shrink-0">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <div>
+                                    <strong>Hours</strong>
+                                    <span>Mon-Fri: 9AM - 5PM</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Light-Mint Why FairMoto? Box -->
+                    <div class="af-why-box">
+                        <h4>Why FairMoto?</h4>
+                        <ul>
+                            <li><span>✓</span> Up to 90% financing available</li>
+                            <li><span>✓</span> Flexible repayment terms</li>
+                            <li><span>✓</span> GPS tracking included</li>
+                            <li><span>✓</span> Path to ownership</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column: Application Form -->
+                <div class="af-apply-form-wrap">
+                    <form class="af-apply-form" id="afApplyForm" action="#" method="post">
+                        <!-- Full Name & Phone Number -->
+                        <div class="af-form-row">
+                            <div class="af-form-group">
+                                <label for="afFullName">Full Name *</label>
+                                <input type="text" id="afFullName" name="full_name" placeholder="Enter your full name"
+                                    required>
+                            </div>
+                            <div class="af-form-group">
+                                <label for="afPhone">Phone Number *</label>
+                                <input type="tel" id="afPhone" name="phone" placeholder="0801 234 5678" required>
+                            </div>
+                        </div>
+
+                        <!-- Email Address -->
+                        <div class="af-form-group">
+                            <label for="afEmail">Email Address *</label>
+                            <input type="email" id="afEmail" name="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <!-- Vehicle Type & Desired Loan Amount -->
+                        <div class="af-form-row">
+                            <div class="af-form-group">
+                                <label>Vehicle Type *</label>
+                                <div class="dropdown af-vehicle-dropdown">
+                                    <input type="radio" name="vehicle_type" id="veh-0" value="" checked hidden>
+                                    <input type="radio" name="vehicle_type" id="veh-1" value="Motorcycle (Okada)"
+                                        hidden>
+                                    <input type="radio" name="vehicle_type" id="veh-2" value="Tricycle (Keke)" hidden>
+
+                                    <button class="af-select-trigger" type="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        <span class="af-val veh-0">Select vehicle type</span>
+                                        <span class="af-val veh-1">Motorcycle (Okada)</span>
+                                        <span class="af-val veh-2">Tricycle (Keke)</span>
+                                        <svg class="af-select-chevron" width="16" height="16" viewBox="0 0 24 24"
+                                            fill="none" stroke="#98A2B3" stroke-width="1.8" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <polyline points="6 9 12 15 18 9"></polyline>
+                                        </svg>
+                                    </button>
+                                    <ul class="dropdown-menu af-dropdown-menu">
+                                        <li><label for="veh-1" class="dropdown-item">Motorcycle (Okada)</label></li>
+                                        <li><label for="veh-2" class="dropdown-item">Tricycle (Keke)</label></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="af-form-group">
+                                <label for="afLoanAmount">Desired Loan Amount *</label>
+                                <input type="text" id="afLoanAmount" name="loan_amount" placeholder="e.g., 5,000,000"
+                                    required>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="af-form-group">
+                            <label for="afLocation">Location *</label>
+                            <input type="text" id="afLocation" name="location" placeholder="Your city/area" required>
+                        </div>
+
+                        <!-- Current Employment/Business -->
+                        <div class="af-form-group">
+                            <label for="afEmployment">Current Employment/Business *</label>
+                            <textarea id="afEmployment" name="employment" rows="3"
+                                placeholder="Tell us about your current work as a keke or okada operator"
+                                required></textarea>
+                        </div>
+
+                        <!-- Additional Information (Optional) -->
+                        <div class="af-form-group">
+                            <label for="afAdditional">Additional Information (Optional)</label>
+                            <textarea id="afAdditional" name="additional_info" rows="3"
+                                placeholder="Any additional details you'd like to share"></textarea>
+                        </div>
+                    </form>
+
+                    <!-- Separate Div 1: Submit Button -->
+                    <div class="af-apply-action">
+                        <button type="submit" form="afApplyForm" class="af-apply-submit">Submit Enquiry</button>
+                    </div>
+
+                    <!-- Separate Div 2: Legal Note -->
+                    <div class="af-apply-disclaimer">
+                        <p>By submitting this form, you agree to be contacted by our asset finance team.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Frequently Asked Questions Section (Pure HTML + External CSS) -->
+    <section class="af-faq-section">
+        <div class="af-faq-cont">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="af-faq-list">
+                <!-- Question 1 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>What vehicles can I finance with FairMoto?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        FairMoto finances 2-wheelers (motorcycles/okada) and 3-wheelers (tricycles/keke) for commercial
+                        transportation operators. The vehicles must meet our quality and safety standards.
+                    </div>
+                </details>
+
+                <!-- Question 2 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>How much do I need for a down payment?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        You only need 10% of the vehicle cost as a down payment. FairMoney will finance the remaining
+                        90%,
+                        making ownership accessible to more operators.
+                    </div>
+                </details>
+
+                <!-- Question 3 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>What are the interest rates and repayment terms?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        Asset Finance comes with a 4% monthly interest rate. You can choose repayment periods of 24, 30,
+                        or
+                        36 months depending on what works best for your business cash flow.
+                    </div>
+                </details>
+
+                <!-- Question 4 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>Who is eligible for FairMoto?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        Active keke or okada operators with proof of income from their transportation business can
+                        apply.
+                        You'll need to show your earnings and meet our credit requirements. Fill out the enquiry form
+                        above
+                        to get started.
+                    </div>
+                </details>
+
+                <!-- Question 5 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>How do I apply for Asset Finance?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        Asset Finance is currently processed offline. Fill out the enquiry form on this page and our
+                        team
+                        will contact you within 24-48 hours to guide you through the application process.
+                    </div>
+                </details>
+
+                <!-- Question 6 -->
+                <details class="af-faq-item" name="af-faq">
+                    <summary>
+                        <span>When do I own the vehicle?</span>
+                        <svg class="af-faq-chevron" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg>
+                    </summary>
+                    <div class="af-faq-answer">
+                        Once you complete all your monthly payments according to your financing agreement (24-36
+                        months),
+                        the vehicle becomes fully yours with no additional fees or requirements.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="foot">
+        <div class="footer-box">
+            <div class="footer-brand">
+                <a href="#" class="ft-logo">
+                    <img src="fairmoney-ft-lg.png" alt="" class="lg-alone">
+                    <img src="fairmoney-ft-lg-mk.png" alt="" class="lg-text">
+                </a>
+                <p class="brd-address">28 Pade Odanye Close,
+                    Adeniyi Jones, Ikeja, Lagos
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-linkedin h-4 w-4">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect width="4" height="12" x="2" y="9"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-facebook h-4 w-4">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-instagram h-4 w-4">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-youtube h-4 w-4">
+                            <path
+                                d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17">
+                            </path>
+                            <path d="m10 15 5-3-5-3z"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="applink-download">
+                    <a href="#" class="link-bg"><img src="googleplay-logo.png" alt=""><span class="spn">Google
+                            Play</span></a>
+                    <a href="#" class="link-bg"><img src="applestore-logo.png" alt=""><span class="spn">App
+                            Store</span></a>
+                </div>
+                <p class="copyright">All rights reserved. © 2026 FairMoney
+                </p>
+            </div>
+            <div class="second-column">
+                <div class="commercial">
+                    <p class="licensed-text">Licensed By</p>
+                    <div class="bank-flex">
+                        <img src="licensed-logo.png" alt="" class="licen-logo">
+                        <img src="cbn-logo-official.png" alt="" class="cbn-logo">
+                        <span class="cbn-text">Central Bank Of Nigeria</span>
+                    </div>
+                </div>
+                <div class="insurance">
+                    <p class="depo-text">Deposits Insured By</p>
+                    <div class="insure-logo">
+                        <img src="insurance-very-logo.png" alt="" class="insure-auth">
+                        <img src="NDIC-logo.png" alt="" class="ndic-auth">
+                    </div>
+                </div>
+            </div>
+            <div class="third-column">
+                <h4 class="h4-text">Link</h4>
+                <ul class="link-details">
+                    <li><a href="../../landing_page/index.html" class="c-text">Home</a></li>
+                    <li><a href="../../page 2/business/business.html" class="c-text">Fairmoney Business</a></li>
+                    <li><a href="../asset-finance/asset-finance.html" class="c-text">Asset Finance</a></li>
+                    <li><a href="#" class="c-text">Our Company</a></li>
+                    <li><a href="#" class="c-text">Contact Us</a></li>
+                    <li><a href="#" class="c-text">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="fourth-column">
+                <h4 class="h4-text">Products</h4>
+                <ul class="product-details">
+                    <li><a href="../../page 4/banking/banking.html" class="c-text">Banking</a></li>
+                    <li><a href="#" class="c-text">Personal Loans</a></li>
+                    <li><a href="#" class="c-text">Business Loans</a></li>
+                    <li><a href="../../page 5/savings.html" class="c-text">Savings</a></li>
+                    <li><a href="#" class="c-text">FlexiCredit</a></li>
+                </ul>
+            </div>
+            <div class="fifth-column">
+                <h4 class="h4-text">Legal & Compliance</h4>
+                <ul class="legal-details">
+                    <li><a href="#" class="c-text">Terms and Conditions</a></li>
+                    <li><a href="#" class="c-text">Privacy Policy</a></li>
+                    <li><a href="#" class="c-text">Cookie Policy</a></li>
+                    <li><a href="#" class="c-text">Whistleblower Policy</a></li>
+                    <li><a href="#" class="c-text">FlexiCredit Terms and Conditions</a></li>
+                    <li><a href="#" class="c-text">Cookie Preferences</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
